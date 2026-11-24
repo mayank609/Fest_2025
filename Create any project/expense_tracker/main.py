@@ -3,6 +3,8 @@ import manager
 import report
 from utils import print_table, clear_screen
 
+import utils.transport
+import utils.session
 def main():
     while True:
         print("\n=== Expense Tracker ===")
